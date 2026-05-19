@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.pyc
+__pycache__/
+v_b64.txt
+n_b64.txt
+c_b64.txt
+*.json
+!package.json
